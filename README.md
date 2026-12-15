@@ -1,6 +1,6 @@
 # 👋 About Me
 
-Full Stack Web3 Developer
+meowing around!
 
 ---
 
