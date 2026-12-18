@@ -1,7 +1,5 @@
 ## meowing around!
 
----
-
 ## Projects
 
 - **[Klyp](https://klyp.trade)**: Social trading app built on the fee sharing model of bags.fm
